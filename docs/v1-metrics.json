@@ -1,0 +1,180 @@
+{
+  "dataset_note": "Synthetic Chinese reviews authored for the V1.0 demonstration",
+  "split_manifest": {
+    "source_sha256": "5f00deb7c687f48253c52aa64ef4f3f6d119e7640740ad44acc12891a08c243b",
+    "seed": 42,
+    "input_rows": 640,
+    "invalid_rows": 0,
+    "duplicates_removed": 0,
+    "conflicting_rows_removed": 0,
+    "splits": {
+      "train": {
+        "rows": 512,
+        "labels": {
+          "1": 256,
+          "0": 256
+        },
+        "groups": [
+          "expression-03",
+          "expression-04",
+          "expression-05",
+          "expression-06",
+          "expression-07",
+          "expression-08",
+          "expression-09",
+          "expression-10",
+          "expression-11",
+          "expression-12",
+          "expression-13",
+          "expression-14",
+          "expression-15",
+          "expression-17",
+          "expression-19",
+          "expression-20"
+        ],
+        "sha256": "9e8f59f2a50a1a50b670a30e96e5309f8d82e5b3de53e2fc90ba9dfd3f7735a2"
+      },
+      "validation": {
+        "rows": 64,
+        "labels": {
+          "1": 32,
+          "0": 32
+        },
+        "groups": [
+          "expression-01",
+          "expression-16"
+        ],
+        "sha256": "1f3a9ca0f51f12b74ec3fa26f9470be90fc5217bb7263d07fe1078ed634f8c1b"
+      },
+      "test": {
+        "rows": 64,
+        "labels": {
+          "1": 32,
+          "0": 32
+        },
+        "groups": [
+          "expression-02",
+          "expression-18"
+        ],
+        "sha256": "bf1378c6cf28c849d58c3d676a35a3c6a65da37ba436057664410a59ba800ca3"
+      }
+    }
+  },
+  "settings": {
+    "base_model": "https://huggingface.co/google-bert/bert-base-chinese",
+    "revision": "8f23c25b06e129b6c986331a13d8d025a92cf0ea",
+    "epochs": 2,
+    "batch_size": 8,
+    "learning_rate": 3e-05,
+    "max_length": 96,
+    "seed": 42,
+    "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "precision": "BF16 mixed precision",
+    "torch": "2.14.1+cu126",
+    "transformers": "4.51.3"
+  },
+  "validation_history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.10452312976121902,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.0001697358675301075,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    }
+  ],
+  "best_epoch": 1,
+  "test": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "confusion_matrix": [
+      [
+        32,
+        0
+      ],
+      [
+        0,
+        32
+      ]
+    ],
+    "classification_report": {
+      "负向": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 32.0
+      },
+      "正向": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 32.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 64.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 64.0
+      }
+    }
+  },
+  "baseline_test": {
+    "accuracy": 0.75,
+    "macro_f1": 0.7333333333333334,
+    "confusion_matrix": [
+      [
+        32,
+        0
+      ],
+      [
+        16,
+        16
+      ]
+    ],
+    "classification_report": {
+      "负向": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1-score": 0.8,
+        "support": 32.0
+      },
+      "正向": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1-score": 0.6666666666666666,
+        "support": 32.0
+      },
+      "accuracy": 0.75,
+      "macro avg": {
+        "precision": 0.8333333333333333,
+        "recall": 0.75,
+        "f1-score": 0.7333333333333334,
+        "support": 64.0
+      },
+      "weighted avg": {
+        "precision": 0.8333333333333333,
+        "recall": 0.75,
+        "f1-score": 0.7333333333333334,
+        "support": 64.0
+      }
+    }
+  },
+  "label_order": [
+    "负向",
+    "正向"
+  ],
+  "weight_sha256": "bb01f3035dccc10f1b90f3bc722621a754c586cc61e4c81491653d241a2d9130",
+  "seconds": 14.39,
+  "cuda_peak_allocated_mib": 1972.91
+}

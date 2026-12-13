@@ -1,0 +1,152 @@
+[
+  {
+    "input": "音质清晰，做工扎实，包装很严实，这次购物很满意。",
+    "overall": {
+      "label": "正向",
+      "probabilities": {
+        "负向": 0.00011803462984971702,
+        "正向": 0.9998819828033447
+      },
+      "truncated": false
+    },
+    "aspects": [
+      {
+        "aspect": "功能性能",
+        "polarity": "正向",
+        "evidence": [
+          "音质清晰"
+        ]
+      },
+      {
+        "aspect": "产品质量",
+        "polarity": "正向",
+        "evidence": [
+          "做工扎实"
+        ]
+      },
+      {
+        "aspect": "包装配件",
+        "polarity": "正向",
+        "evidence": [
+          "包装很严实"
+        ]
+      }
+    ]
+  },
+  {
+    "input": "质量很差，耳机坏了，客服敷衍，我要退货。",
+    "overall": {
+      "label": "负向",
+      "probabilities": {
+        "负向": 0.9996298551559448,
+        "正向": 0.0003701451641973108
+      },
+      "truncated": false
+    },
+    "aspects": [
+      {
+        "aspect": "产品质量",
+        "polarity": "负向",
+        "evidence": [
+          "质量很差",
+          "耳机坏了"
+        ]
+      },
+      {
+        "aspect": "售后",
+        "polarity": "负向",
+        "evidence": [
+          "客服敷衍",
+          "我要退货"
+        ]
+      }
+    ]
+  },
+  {
+    "input": "耳机音质清晰，做工扎实，包装很严实，但是物流很慢，客服回复敷衍。",
+    "overall": {
+      "label": "负向",
+      "probabilities": {
+        "负向": 0.9992117881774902,
+        "正向": 0.0007881373749114573
+      },
+      "truncated": false
+    },
+    "aspects": [
+      {
+        "aspect": "功能性能",
+        "polarity": "正向",
+        "evidence": [
+          "耳机音质清晰"
+        ]
+      },
+      {
+        "aspect": "产品质量",
+        "polarity": "正向",
+        "evidence": [
+          "做工扎实"
+        ]
+      },
+      {
+        "aspect": "包装配件",
+        "polarity": "正向",
+        "evidence": [
+          "包装很严实"
+        ]
+      },
+      {
+        "aspect": "物流",
+        "polarity": "负向",
+        "evidence": [
+          "物流很慢"
+        ]
+      },
+      {
+        "aspect": "售后",
+        "polarity": "负向",
+        "evidence": [
+          "客服回复敷衍"
+        ]
+      }
+    ]
+  },
+  {
+    "input": "收到快递了。包装中规中矩。",
+    "overall": {
+      "label": "正向",
+      "probabilities": {
+        "负向": 0.00014365589595399797,
+        "正向": 0.9998563528060913
+      },
+      "truncated": false
+    },
+    "aspects": [
+      {
+        "aspect": "物流",
+        "polarity": "无法判断",
+        "evidence": [
+          "收到快递了"
+        ]
+      },
+      {
+        "aspect": "包装配件",
+        "polarity": "中性",
+        "evidence": [
+          "包装中规中矩"
+        ]
+      }
+    ]
+  },
+  {
+    "input": "普通留言。",
+    "overall": {
+      "label": "正向",
+      "probabilities": {
+        "负向": 0.005528891924768686,
+        "正向": 0.9944710731506348
+      },
+      "truncated": false
+    },
+    "aspects": []
+  }
+]

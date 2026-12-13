@@ -1,0 +1,9 @@
+[paths]
+raw_dir = "data/raw"
+processed_dir = "data/processed"
+model_dir = "outputs/models"
+log_dir = "logs"
+
+[runtime]
+seed = 42
+log_level = "INFO"

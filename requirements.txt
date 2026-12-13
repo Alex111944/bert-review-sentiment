@@ -1,0 +1,8 @@
+# Install PyTorch separately for CPU/CUDA using the README.
+transformers==4.51.3
+huggingface-hub==0.32.6
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+streamlit==1.45.1
+plotly==6.1.2
